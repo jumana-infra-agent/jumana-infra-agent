@@ -1,16 +1,15 @@
-## Hi there 👋
+# Jumana Al-Juhani
 
-<!--
-**jumana-infra-agent/jumana-infra-agent** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT Graduate specializing in **Network Systems Administration**, with an interest in **Networking**, **IT Infrastructure**, **Systems Administration**, and **Cybersecurity**.
 
-Here are some ideas to get you started:
+## Featured Project
+- **[AI IT Infrastructure Agent](https://github.com/jumana-infra-agent/ai-infra-agent)** — An AI-powered IT infrastructure project featuring network diagnostics, system monitoring, and security analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Interests
+- **Networking:** Routing, Switching, VLANs, Network Troubleshooting.
+- **Systems Administration:** Windows Administration, Active Directory, Server Management.
+- **Cybersecurity:** Security Monitoring, Log Analysis, Threat Detection.
+- **IT Infrastructure:** Network Monitoring, Documentation, Infrastructure Management.
+
+## Contact
+- **GitHub:** [@jumana-infra-agent](https://github.com/jumana-infra-agent)
