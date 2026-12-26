@@ -1,4 +1,4 @@
-# Jumana Al-Juhani
+# Jumana Al-Jihani
 
 IT Graduate specializing in **Network Systems Administration**, with an interest in **Networking**, **IT Infrastructure**, **Systems Administration**, and **Cybersecurity**.
 
